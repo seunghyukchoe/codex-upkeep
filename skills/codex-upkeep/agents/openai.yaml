@@ -1,0 +1,4 @@
+interface:
+  display_name: "Codex Upkeep"
+  short_description: "Audit, recall, and safely prune Codex storage"
+  default_prompt: "Use $codex-upkeep to audit my local Codex storage and build a verified recall archive before pruning anything."
